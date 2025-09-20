@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FitB | Gym & Fitness Center</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <div class="header-logo">FitB</div>
+      <nav class="header-nav" id="nav-menu">
+        <a href="#home">Home</a>
+        <a href="#classes">Classes</a>
+        <a href="#plans">Plans</a>
+        <a href="#shop">Shop</a>
+        <a href="#checkup">Check-Up</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#contact" class="btn btn-primary">Join Now</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle">☰</button>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="container hero__content">
+      <div class="hero__text">
+        <h1>Your Transformational Fitness Journey Starts Here</h1>
+        <p>Professional coaching, smart tracking, and premium facilities to reach your peak.</p>
+        <div class="hero__buttons">
+          <a href="#plans" class="btn btn-primary">View Plans</a>
+          <a href="#checkup" class="btn btn-outline">Log Today</a>
+        </div>
+      </div>
+      <div class="hero__image">
+        <img src="images/hero.jpg" alt="Fitness Center">
+      </div>
+    </div>
+  </section>
+
+  <section class="section classes" id="classes">
+    <div class="container">
+      <h2>Our Classes</h2>
+      <p class="section-sub">Programs tailored for every fitness level.</p>
+      <div class="cards classes-cards">
+        <div class="card">Strength & Conditioning</div>
+        <div class="card">HIIT & Cardio</div>
+        <div class="card">Yoga & Mindfulness</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section plans" id="plans">
+    <div class="container">
+      <h2>Membership Plans</h2>
+      <p class="section-sub">Choose what fits your lifestyle best.</p>
+      <div class="cards plans-cards">
+        <div class="plan-card">
+          <h3>Starter</h3>
+          <div class="plan-card__price">$15<span>/month</span></div>
+          <ul class="plan-features">
+            <li>Gym Access</li>
+            <li>Group Classes</li>
+            <li>Locker Access</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Select</a>
+        </div>
+        <div class="plan-card plan-card--featured">
+          <h3>Premium</h3>
+          <div class="plan-card__price">$49<span>/month</span></div>
+          <ul class="plan-features">
+            <li>All Starter Features</li>
+            <li>Personal Trainer</li>
+            <li>Supplements Discount</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Select</a>
+        </div>
+        <div class="plan-card">
+          <h3>Elite</h3>
+          <div class="plan-card__price">$79<span>/month</span></div>
+          <ul class="plan-features">
+            <li>24/7 Access</li>
+            <li>Spa & Recovery</li>
+            <li>Dietitian Support</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Select</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section shop" id="shop">
+    <div class="container">
+      <h2>Shop Products</h2>
+      <p class="section-sub">Gear & supplements trusted by our coaches.</p>
+      <div class="cards product-cards">
+        <div class="product-card">
+          <img src="images/product1.jpg" alt="Protein Powder">
+          <h4>Whey Protein</h4>
+          <div class="product-price">$49.99</div>
+          <button class="btn btn-primary">Buy Now</button>
+        </div>
+        <div class="product-card">
+          <img src="images/product2.jpg" alt="Fitness Gloves">
+          <h4>Fitness Gloves</h4>
+          <div class="product-price">$15.99</div>
+          <button class="btn btn-primary">Buy Now</button>
+        </div>
+        <div class="product-card">
+          <img src="images/product3.jpg" alt="Shaker Bottle">
+          <h4>Shaker Bottle</h4>
+          <div class="product-price">$9.99</div>
+          <button class="btn btn-primary">Buy Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section checkup" id="checkup">
+    <div class="container small-container">
+      <h2>Daily Check-Up</h2>
+      <form class="checkup-form">
+        <div class="form-group"><label for="date">Date</label><input type="date" id="date" required></div>
+        <div class="form-group"><label for="weight">Weight (kg)</label><input type="number" id="weight" step="0.1" required></div>
+        <div class="form-group"><label for="calories">Calories Intake</label><input type="number" id="calories" required></div>
+        <div class="form-group"><label for="workout">Workout (brief)</label><input type="text" id="workout" placeholder="E.g. Cardio 30 min" required></div>
+        <button type="submit" class="btn btn-primary">Save Entry</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section dashboard" id="dashboard">
+    <div class="container small-container">
+      <h2>Your Dashboard</h2>
+      <div class="dashboard-cards">
+        <div class="dashboard-card">
+          <h3>Latest Weight</h3>
+          <div class="dashboard-value" id="dashWeight">-</div>
+        </div>
+        <div class="dashboard-card">
+          <h3>Latest Calories</h3>
+          <div class="dashboard-value" id="dashCals">-</div>
+        </div>
+        <div class="dashboard-card">
+          <h3>Streak</h3>
+          <div class="dashboard-value" id="dashStreak">0 days</div>
+        </div>
+      </div>
+      <h3>Daily Report</h3>
+      <table class="report-table">
+        <thead>
+          <tr><th>Date</th><th>Weight</th><th>Calories</th><th>Workout</th></tr>
+        </thead>
+        <tbody id="reportBody">
+          <!-- entries will go here -->
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="container small-container">
+      <h2>Contact Us</h2>
+      <form class="contact-form">
+        <div class="form-group"><input type="text" placeholder="Your Name" required></div>
+        <div class="form-group"><input type="email" placeholder="Your Email" required></div>
+        <div class="form-group"><textarea placeholder="Your Message" rows="4"></textarea></div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>© <span id="year"></span> FitB Gym. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+<script>
+  // mobile nav toggle
+  const navToggle = document.getElementById('nav-toggle');
+  const navMenu = document.getElementById('nav-menu');
+  navToggle.addEventListener('click', ()=> {
+    navMenu.classList.toggle('open');
+  });
+
+  // daily checkup data + dashboard + report
+  let entries = JSON.parse(localStorage.getItem('fitb_entries') || '[]');
+  const dashWeight = document.getElementById('dashWeight');
+  const dashCals = document.getElementById('dashCals');
+  const dashStreak = document.getElementById('dashStreak');
+  const reportBody = document.getElementById('reportBody');
+
+  function refreshDashboard() {
+    if (entries.length === 0) return;
+    const sorted = entries.slice().sort((a,b)=> new Date(b.date) - new Date(a.date));
+    const latest = sorted[0];
+    dashWeight.textContent = latest.weight + ' kg';
+    dashCals.textContent = latest.calories + ' kcal';
+    // calculate streak
+    let streak = 1;
+    for (let i = 1; i < sorted.length; i++) {
+      const prev = new Date(sorted[i-1].date);
+      const curr = new Date(sorted[i].date);
+      if ((prev - curr)/(1000*60*60*24) === 1) streak++;
+      else break;
+    }
+    dashStreak.textContent = streak + ' days';
+
+    reportBody.innerHTML = sorted.map(e => 
+      `<tr>
+         <td>${e.date}</td><td>${e.weight}</td>
+         <td>${e.calories}</td><td>${e.workout}</td>
+       </tr>`).join('');
+  }
+
+  document.querySelector('.checkup-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const date = document.getElementById('date').value;
+    const weight = document.getElementById('weight').value;
+    const calories = document.getElementById('calories').value;
+    const workout = document.getElementById('workout').value;
+    if (!date || !weight || !calories || !workout) {
+      alert('Fill all!');
+      return;
+    }
+    // check if date exists
+    const exists = entries.find(e=>e.date === date);
+    if (exists) {
+      exists.weight = weight;
+      exists.calories = calories;
+      exists.workout = workout;
+    } else {
+      entries.push({ date, weight, calories, workout });
+    }
+    localStorage.setItem('fitb_entries', JSON.stringify(entries));
+    refreshDashboard();
+    e.target.reset();
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+  refreshDashboard();
+</script>
+</body>
+</html>
